@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.pyo
+*.pyd
+
+# Local data artifacts
+data/raw/*
+!data/raw/.gitkeep
+
+# Generated outputs
+outputs/*
+!outputs/.gitkeep
